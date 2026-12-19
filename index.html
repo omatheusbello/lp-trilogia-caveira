@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trilogia Caveira · Fabrício Medeiros</title>
-<meta name="description" content="Trilogia Caveira de Fabrício Medeiros: Mentalidade Caveira, A Psicologia na Mesa de Negociação e As Sete Facas Contra Objeções de Preço. 3 e-books por R$ 47.">
+<meta name="description" content="Trilogia Caveira de Fabrício Medeiros: O Código Caveira, A Psicologia na Mesa de Negociação e As Sete Facas Contra Objeções de Preço. 3 e-books por R$ 47.">
 <meta property="og:title" content="Trilogia Caveira | Quebre a Banca">
 <meta property="og:description" content="3 e-books de negociação por R$ 47. Pare de dar desconto. Comece a negociar como caveira.">
-<meta property="og:image" content="assets/livro-mentalidade-caveira-3d.jpg">
+<meta property="og:image" content="assets/livro-codigo-caveira-3d.jpg">
 <link rel="icon" href="assets/logo-quebre-a-banca.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
@@ -66,6 +66,27 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 @media(prefers-reduced-motion:reduce){.float,.reveal{animation:none}.card:hover{translate:none}.tab:hover,.btn:hover{transform:none}}
 @media(max-width:900px){.g2,.g3{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style>
+<style>
+.pc-overlay{position:fixed;inset:0;z-index:1000;background:rgba(5,5,5,.78);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.pc-overlay[hidden]{display:none}
+.pc-card{position:relative;width:100%;max-width:460px;background:#fff;color:#0b0b0b;border-radius:28px;padding:clamp(24px,5vw,40px);box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Poppins,sans-serif;animation:pc-in .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pc-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.pc-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#f2f2f2;color:#0b0b0b;font-size:24px;line-height:1;cursor:pointer}
+.pc-close:hover{background:#e6e6e6}
+.pc-tag{display:inline-block;margin:0 0 14px;padding:6px 14px;border-radius:999px;background:#fde7e8;color:#c50d17;font:700 13px Montserrat,sans-serif}
+.pc-title{margin:0 0 8px;font:italic 900 clamp(24px,4vw,30px)/1.1 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.pc-sub{margin:0 0 22px;font-size:15px;line-height:1.55;color:#444}
+.pc-field{display:block;margin-bottom:14px}
+.pc-field span{display:block;margin-bottom:6px;font:600 14px Poppins,sans-serif}
+.pc-field input{width:100%;box-sizing:border-box;min-height:52px;padding:12px 18px;border:2px solid #e3e3e3;border-radius:16px;font:16px Poppins,sans-serif;color:#0b0b0b;background:#fafafa;outline:none;transition:border-color .2s,background .2s}
+.pc-field input:focus{border-color:#e10f1a;background:#fff}
+.pc-field input[aria-invalid="true"]{border-color:#e10f1a;background:#fff5f5}
+.pc-err{min-height:20px;margin:0 0 8px;font-size:14px;color:#c50d17}
+.pc-submit{width:100%;min-height:58px;border:0;border-radius:999px;background:linear-gradient(180deg,#ff2a35,#e10f1a);color:#fff;font:800 16px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.02em;cursor:pointer;box-shadow:0 12px 30px rgba(225,15,26,.4)}
+.pc-submit:disabled{opacity:.7;cursor:wait}
+.pc-safe{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 0 0;font-size:13px;color:#555;text-align:center}
+@media(prefers-reduced-motion:reduce){.pc-card{animation:none}}
+</style>
 </head>
 <body>
 <div style="font-family: Poppins, sans-serif; color: #0b0b0b; background: #ffffff; width: 100%; overflow-x: hidden">
@@ -75,15 +96,15 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="wrap">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 24px">
 <img src="assets/logo-quebre-a-banca.png" alt="Quebre a Banca" style="height: 36px; width: auto; display: block">
-<a href="#oferta" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.3); color: #ffffff; font: 700 14px Montserrat, sans-serif; text-decoration: none">Garantir a trilogia</a>
+<a href="#oferta" data-checkout style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,.3); color: #ffffff; font: 700 14px Montserrat, sans-serif; text-decoration: none">Garantir a trilogia</a>
 </div>
 <div class="th-grid">
 <div class="th-text th-in">
 <span class="th-tag"><i></i>Trilogia Caveira · Fabrício Medeiros</span>
 <h1 class="th-title">Pare de dar <span class="riscado">desconto.</span><br>Comece a negociar<br>como <span class="destaque">caveira.</span></h1>
-<p class="th-sub">Três livros para quem vive de fechar negócio: <strong>a mentalidade</strong> de quem senta na mesa sem medo, <strong>a psicologia</strong> que faz o cliente dizer sim e <strong>sete facas</strong> para cortar a objeção de preço.</p>
+<p class="th-sub">Três livros para quem vive de fechar negócio: <strong>o código</strong> de quem vende, lidera e decide sem pedir licença, <strong>a psicologia</strong> que faz o cliente dizer sim e <strong>sete facas</strong> para cortar a objeção de preço.</p>
 <div class="th-cta">
-<a class="th-btn" href="#oferta">Quero a trilogia por R$ 47<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="th-btn" href="#oferta" data-checkout>Quero a trilogia por R$ 47<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 <div class="th-meta">
 <span><svg viewBox="0 0 24 24" fill="none" stroke="#ff2a35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"></path></svg>3 e-books</span>
@@ -97,7 +118,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="th-books">
 <div class="th-book th-esq"><img src="assets/capa-psicologia.jpg" alt=""></div>
 <div class="th-book th-dir"><img src="assets/capa-sete-facas.jpg" alt=""></div>
-<div class="th-book th-meio"><img src="assets/capa-mentalidade-caveira.jpg" alt=""></div>
+<div class="th-book th-meio"><img src="assets/capa-codigo-caveira.jpg" alt=""></div>
 </div>
 <div class="th-selo"><small>3 livros por</small><b>R$ 47</b></div>
 </div>
@@ -142,8 +163,8 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 
 <div class="g3 reveal" style="margin-bottom: 24px">
 <button class="tab" type="button" data-pick="0" data-on="yes" style="display: flex; align-items: center; gap: 16px; width: 100%; padding: 14px 18px; border-radius: 20px; font-family: Poppins, sans-serif; color: #0b0b0b; text-align: left; background: #f7f7f7; border: 2px solid transparent">
-<img src="assets/livro-mentalidade-caveira-3d.jpg" alt="" style="width: 56px; height: auto; border-radius: 6px; flex-shrink: 0">
-<span style="text-align: left"><span style="display: block; font: 800 12px Montserrat, sans-serif; color: #e10f1a; margin-bottom: 4px">LIVRO 1</span><span style="display: block; font: 800 16px/1.25 Montserrat, sans-serif">Mentalidade Caveira</span></span>
+<img src="assets/livro-codigo-caveira-3d.jpg" alt="" style="width: 56px; height: auto; border-radius: 6px; flex-shrink: 0">
+<span style="text-align: left"><span style="display: block; font: 800 12px Montserrat, sans-serif; color: #e10f1a; margin-bottom: 4px">LIVRO 1</span><span style="display: block; font: 800 16px/1.25 Montserrat, sans-serif">O Código Caveira</span></span>
 </button>
 <button class="tab" type="button" data-pick="1" data-on="no" style="display: flex; align-items: center; gap: 16px; width: 100%; padding: 14px 18px; border-radius: 20px; font-family: Poppins, sans-serif; color: #0b0b0b; text-align: left; background: #f7f7f7; border: 2px solid transparent">
 <img src="assets/livro-psicologia-3d.jpg" alt="" style="width: 56px; height: auto; border-radius: 6px; flex-shrink: 0">
@@ -159,13 +180,22 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="panel" data-panel="0">
 <div class="g2">
 <div class="tilt" style="background: #ffffff; border-radius: 24px; display: flex; justify-content: center; padding: 36px; box-shadow: 0 12px 40px rgba(0,0,0,.08)">
-<img src="assets/livro-mentalidade-caveira-3d.jpg" alt="Capa do livro Mentalidade Caveira" style="width: 74%; max-width: 320px; height: auto; display: block">
+<img src="assets/livro-codigo-caveira-3d.jpg" alt="Capa do livro O Código Caveira" style="width: 80%; max-width: 340px; height: auto; display: block">
 </div>
 <div>
-<p style="margin: 0 0 8px; font: 800 14px Montserrat, sans-serif; color: #e10f1a">LIVRO 1 · A SUA CABEÇA</p>
-<h3 style="margin: 0 0 16px; font: italic 900 clamp(30px, 3.4vw, 44px)/1.05 Montserrat, sans-serif; text-transform: uppercase">Mentalidade Caveira</h3>
-<p style="margin: 0 0 16px; font-size: 17px; line-height: 1.65; color: #333">Antes de qualquer técnica vem a postura. Este é o livro de quem cansou de negociar com medo de perder a venda e quer sentar na mesa sabendo o quanto vale.</p>
-<p style="margin: 0 0 24px; font-size: 17px; line-height: 1.65; color: #333">É a base dos outros dois: sem a cabeça no lugar, nenhum script resiste ao primeiro "vou pensar".</p>
+<p style="margin: 0 0 8px; font: 800 14px Montserrat, sans-serif; color: #e10f1a">LIVRO 1 · AS REGRAS DO JOGO</p>
+<h3 style="margin: 0 0 8px; font: italic 900 clamp(30px, 3.4vw, 44px)/1.05 Montserrat, sans-serif; text-transform: uppercase">O Código Caveira</h3>
+<p style="margin: 0 0 16px; font: 600 17px/1.4 Poppins, sans-serif; color: #e10f1a">100 leis para quem decidiu devolver os golpes da vida.</p>
+<p style="margin: 0 0 20px; font-size: 17px; line-height: 1.65; color: #333">Cem leis curtas e sem autoajuda para vender sem virar bajulador, liderar sem posar de super-herói e decidir sem esperar o dia em que tudo vai estar no lugar. Abra em qualquer página, pegue uma lei e leve para a próxima reunião.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; font-size: 15px; line-height: 1.45">
+<div style="background: #ffffff; border-radius: 14px; padding: 12px 16px"><b>Leis 1 a 20:</b> mentalidade caveira, a guerra que começa dentro</div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px 16px"><b>Leis 21 a 40:</b> vendas, negociação e fechamento</div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px 16px"><b>Leis 41 a 60:</b> liderança sem mordomia</div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px 16px"><b>Leis 61 a 80:</b> comunicação e influência</div>
+<div style="background: #ffffff; border-radius: 14px; padding: 12px 16px"><b>Leis 81 a 100:</b> vida, dinheiro e legado</div>
+<div style="background: #0b0b0b; color: #ffffff; border-radius: 14px; padding: 12px 16px"><b style="color: #ff5a63">7 histórias reais</b> do Fabrício, do frete que ele esqueceu de conferir ao bom-dia que demorou 12 anos</div>
+</div>
+<p style="margin: 0 0 24px; font-size: 15px; line-height: 1.6; color: #555; font-style: italic">Lei 33: "Tá caro" pode ser falta de verba, falta de confiança ou só um pedido de desconto. Descubra qual dos três antes de abrir a tabela.</p>
 <button type="button" data-pick="1" style="min-height: 44px; padding: 0 22px; border-radius: 999px; border: 2px solid #0b0b0b; background: transparent; font: 700 14px Montserrat, sans-serif; cursor: pointer">Próximo livro →</button>
 </div>
 </div>
@@ -208,7 +238,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <span style="background: #0b0b0b; color: #ffffff; border-radius: 999px; padding: 8px 14px"><b style="color: #ff5a63">7</b> Último round</span>
 </div>
 <p style="margin: 0 0 24px; font-size: 15px; color: #555">E no final, um exercício para montar o seu script contra as 3 objeções que você mais escuta.</p>
-<a class="btn" href="#oferta" style="min-height: 48px; font-size: 14px">Quero os três por R$ 47</a>
+<a class="btn" href="#oferta" data-checkout style="min-height: 48px; font-size: 14px">Quero os três por R$ 47</a>
 </div>
 </div>
 </div>
@@ -263,7 +293,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="tc-fan" role="img" aria-label="Capas dos três e-books da Trilogia Caveira">
 <div class="tc-book tc-esq"><img src="assets/capa-psicologia.jpg" alt=""></div>
 <div class="tc-book tc-dir"><img src="assets/capa-sete-facas.jpg" alt=""></div>
-<div class="tc-book tc-meio"><img src="assets/capa-mentalidade-caveira.jpg" alt=""></div>
+<div class="tc-book tc-meio"><img src="assets/capa-codigo-caveira.jpg" alt=""></div>
 </div>
 <div style="flex: 1 1 260px">
 <p style="margin: 0 0 6px; font: 800 14px Montserrat, sans-serif; color: #ff5a63">TRILOGIA CAVEIRA</p>
@@ -272,7 +302,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 <div style="padding: 36px">
 <div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; font-size: 16px; line-height: 1.5">
-<div style="display: flex; gap: 14px; align-items: flex-start; background: #f7f7f7; border-radius: 16px; padding: 14px 18px"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: #e10f1a; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800">✓</span><span><b>Mentalidade Caveira</b>: a postura de quem não implora pelo sim</span></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #f7f7f7; border-radius: 16px; padding: 14px 18px"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: #e10f1a; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800">✓</span><span><b>O Código Caveira</b>: 100 leis de vendas, negociação, liderança e vida</span></div>
 <div style="display: flex; gap: 14px; align-items: flex-start; background: #f7f7f7; border-radius: 16px; padding: 14px 18px"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: #e10f1a; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800">✓</span><span><b>A Psicologia na Mesa de Negociação</b>: 15 vieses cognitivos e 3 cases de campo</span></div>
 <div style="display: flex; gap: 14px; align-items: flex-start; background: #f7f7f7; border-radius: 16px; padding: 14px 18px"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: #e10f1a; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800">✓</span><span><b>As Sete Facas Contra Objeções de Preço</b>: 7 técnicas e o exercício do seu script</span></div>
 <div style="display: flex; gap: 14px; align-items: flex-start; background: #f7f7f7; border-radius: 16px; padding: 14px 18px"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; background: #e10f1a; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800">✓</span><span>E-books digitais, com acesso enviado ao seu e-mail logo após a compra</span></div>
@@ -282,7 +312,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <p style="margin: 0 0 4px; font-size: 15px; color: #555">Tudo isso por</p>
 <p style="margin: 0; font: 900 64px/1 Montserrat, sans-serif; letter-spacing: -0.02em; white-space: nowrap">R$ 47</p>
 </div>
-<a class="btn" href="#oferta" style="min-height: 64px; font-size: 17px">Quero a Trilogia Caveira</a>
+<a class="btn" href="#oferta" data-checkout style="min-height: 64px; font-size: 17px">Quero a Trilogia Caveira</a>
 </div>
 <p style="margin: 24px 0 0; font-size: 15px; line-height: 1.6; color: #444; background: #fde7e8; border-radius: 16px; padding: 16px 20px">Faz a conta: um desconto de 5% numa venda de R$ 1.000 já custa R$ 50. A trilogia inteira custa R$ 47, e o que você aprende vale para todas as próximas negociações.</p>
 <p style="margin: 16px 0 0; font-size: 14px; color: #555; text-align: center">Compra segura pela Eduzz · 7 dias de garantia: se não fizer sentido, você pede o reembolso.</p>
@@ -322,7 +352,7 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 <div class="reveal" style="background: #e10f1a; color: #ffffff; border-radius: 36px; padding: clamp(48px, 7vw, 88px) clamp(24px, 5vw, 64px); text-align: center; box-shadow: 0 30px 80px rgba(225,15,26,.3)">
 <h2 style="margin: 0 0 16px; font: italic 900 clamp(34px, 5vw, 64px)/1.0 Montserrat, sans-serif; letter-spacing: -0.02em; text-transform: uppercase">Aqui não é a Disney.<br>Aqui é faca na caveira.</h2>
 <p style="margin: 0 auto 32px; font-size: 18px; line-height: 1.6; max-width: 560px">Objeção não é muralha. É cortina. Você só precisa da faca certa para atravessar.</p>
-<a href="#oferta" style="display: inline-flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 36px; border-radius: 999px; background: #0b0b0b; color: #ffffff; text-decoration: none; font: 800 16px Montserrat, sans-serif; text-transform: uppercase">Quero a trilogia por R$ 47</a>
+<a href="#oferta" data-checkout style="display: inline-flex; align-items: center; justify-content: center; min-height: 60px; padding: 0 36px; border-radius: 999px; background: #0b0b0b; color: #ffffff; text-decoration: none; font: 800 16px Montserrat, sans-serif; text-transform: uppercase">Quero a trilogia por R$ 47</a>
 </div>
 </div>
 </section>
@@ -343,6 +373,64 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
     document.querySelectorAll('.panel[data-panel]').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==n;});
   }
   document.querySelectorAll('[data-pick]').forEach(function(b){b.addEventListener('click',function(){pick(b.getAttribute('data-pick'));});});
+})();
+</script>
+<div class="pc-overlay" id="pc" hidden role="dialog" aria-modal="true" aria-labelledby="pc-title">
+<div class="pc-card">
+<button type="button" class="pc-close" id="pc-close" aria-label="Fechar">×</button>
+<span class="pc-tag">Trilogia Caveira · R$ 47</span>
+<h2 class="pc-title" id="pc-title">Falta pouco, caveira.</h2>
+<p class="pc-sub">Preencha seus dados e siga para o pagamento seguro na Eduzz. Eles já vão preenchidos lá.</p>
+<form id="pc-form" novalidate>
+<label class="pc-field"><span>Nome completo</span><input id="pc-nome" name="nome" type="text" autocomplete="name" required maxlength="120" placeholder="Seu nome"></label>
+<label class="pc-field"><span>E-mail</span><input id="pc-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" placeholder="voce@email.com"></label>
+<label class="pc-field"><span>WhatsApp com DDD</span><input id="pc-tel" name="telefone" type="tel" autocomplete="tel-national" inputmode="numeric" required maxlength="16" placeholder="(11) 99999-9999"></label>
+<p class="pc-err" id="pc-err" role="alert"></p>
+<button type="submit" class="pc-submit" id="pc-submit">Ir para o pagamento</button>
+<p class="pc-safe"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e10f1a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Compra segura pela Eduzz · 7 dias de garantia</p>
+</form>
+</div>
+</div>
+<script>
+(function(){
+  var CHECKOUT='https://chk.eduzz.com/60E25VZ3W3';
+  var SB_URL='https://lqhsrppuwdckfbxpbhik.supabase.co/rest/v1/leads_precheckout';
+  var SB_KEY='sb_publishable_w72ZKxHskq0fQ9kqfcuiIQ_1hd5_M8o';
+  var UTMS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  var qs=new URLSearchParams(location.search);
+  var ov=document.getElementById('pc'),form=document.getElementById('pc-form'),err=document.getElementById('pc-err'),btn=document.getElementById('pc-submit');
+  var fNome=document.getElementById('pc-nome'),fEmail=document.getElementById('pc-email'),fTel=document.getElementById('pc-tel');
+  var lastFocus=null;
+  function open(e){ if(e) e.preventDefault(); lastFocus=document.activeElement; ov.hidden=false; document.body.style.overflow='hidden'; setTimeout(function(){fNome.focus();},50); }
+  function close(){ ov.hidden=true; document.body.style.overflow=''; if(lastFocus&&lastFocus.focus) lastFocus.focus(); }
+  document.querySelectorAll('[data-checkout]').forEach(function(a){ a.addEventListener('click',open); });
+  document.getElementById('pc-close').addEventListener('click',close);
+  ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!ov.hidden) close(); });
+  fTel.addEventListener('input',function(){
+    var d=fTel.value.replace(/\D/g,'').slice(0,11),o='';
+    if(d.length>0) o='('+d.slice(0,2); if(d.length>=3) o+=') '+d.slice(2,d.length>10?7:6); if(d.length>(d.length>10?7:6)) o+='-'+d.slice(d.length>10?7:6);
+    fTel.value=o;
+  });
+  function bad(el,msg){ el.setAttribute('aria-invalid','true'); err.textContent=msg; el.focus(); return false; }
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); err.textContent='';
+    [fNome,fEmail,fTel].forEach(function(el){el.removeAttribute('aria-invalid');});
+    var nome=fNome.value.trim().replace(/\s+/g,' '), email=fEmail.value.trim().toLowerCase(), tel=fTel.value.replace(/\D/g,'');
+    if(nome.length<3||nome.indexOf(' ')<0) return bad(fNome,'Digite seu nome e sobrenome.');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return bad(fEmail,'Confira o seu e-mail.');
+    if(tel.length<10||tel.length>11) return bad(fTel,'Digite o WhatsApp com DDD.');
+    btn.disabled=true; btn.textContent='Indo para o pagamento...';
+    var lead={nome:nome,email:email,telefone:tel,produto:'trilogia-caveira',pagina:location.href.slice(0,300)};
+    UTMS.forEach(function(k){ var v=qs.get(k); if(v) lead[k]=v.slice(0,150); });
+    var dest=new URL(CHECKOUT);
+    dest.searchParams.set('name',nome); dest.searchParams.set('email',email); dest.searchParams.set('cel',tel);
+    UTMS.slice(0,4).forEach(function(k){ var v=qs.get(k); if(v) dest.searchParams.set(k,v); });
+    var go=function(){ location.href=dest.toString(); };
+    var timer=setTimeout(go,3500);
+    fetch(SB_URL,{method:'POST',headers:{'apikey':SB_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(lead),keepalive:true})
+      .catch(function(){}).then(function(){ clearTimeout(timer); go(); });
+  });
 })();
 </script>
 </body>
