@@ -1,0 +1,9 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/trilogia", "destination": "/", "permanent": false },
+    { "source": "/blackfriday", "destination": "/black-friday", "permanent": true },
+    { "source": "/imersao-2027", "destination": "/imersao", "permanent": false }
+  ]
+}
